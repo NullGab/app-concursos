@@ -1,0 +1,13 @@
+{
+  "name": "app-concursos",
+  "version": "0.3.0",
+  "description": "Banco de questões pessoal para concursos",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning servidor.js",
+    "test": "node --disable-warning=ExperimentalWarning --test 'testes/*.test.js'"
+  }
+}

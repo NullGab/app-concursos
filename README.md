@@ -1,5 +1,7 @@
 # Concursos
 
+**Português** | [English](README.en.md)
+
 Banco de questões pessoal para quem estuda para concursos públicos. Roda só no seu computador: sem conta, sem nuvem e sem internet.
 
 - Questões de certo ou errado e de múltipla escolha, simulados com cronômetro, flashcards e resumos.
